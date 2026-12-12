@@ -39,12 +39,12 @@ print(ones);
 
 #5. Array using arange()
 #- Generate numbers from 10 to 50 with a step size of 5.
-steps = np.linspace(10, 50, 5);
+steps = np.arange(10, 50, 5);
 steps
 
 #6. Array using linspace()
 #- Generate 10 equally spaced numbers between 0 and 100.
-nums = np.linspace(10, 100, 10);
+nums = np.linspace([10, 100, 10]);
 nums
 
 #7. Array Indexing
