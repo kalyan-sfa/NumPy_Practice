@@ -1,4 +1,4 @@
-Numpy_Practice
+#Numpy_Practice
 
 #1. Create an Array
 # Import the NumPy library.
