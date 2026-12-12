@@ -33,7 +33,7 @@ print(f'The data type of array: {arr.dtype}');
 #- Create a 3×3 array filled with zeros.
 #- Create a 2×4 array filled with ones.
 zeros = np.zeros([3, 3]);
-ones = np.ones([3, 3]);
+ones = np.ones([2, 4]);
 print(zeros)
 print(ones);
 
